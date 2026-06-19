@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>TouchDawn</string>
+	<key>CFBundleDisplayName</key>
+	<string>TouchDawn</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.touchdawn.app</string>
+	<key>CFBundleVersion</key>
+	<string>1.0</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleExecutable</key>
+	<string>TouchDawn</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>12.0</string>
+	<!-- App da menu bar: avviabile da Launchpad/Applicazioni ma SENZA icona nel Dock. -->
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<!-- Necessario per chiedere il permesso "Automazione" (controllo di System
+	     Events) usato per inviare ⌘[ / ⌘] in modo affidabile su ogni layout. -->
+	<key>NSAppleEventsUsageDescription</key>
+	<string>TouchDawn usa System Events per inviare le scorciatoie da tastiera alle app (es. avanti/indietro in Notion).</string>
+	<!-- Necessario per leggere il prossimo evento e mostrarlo sulla barra Scrivania.
+	     Senza queste stringhe la richiesta di accesso al Calendario farebbe crashare
+	     il processo: l'item "Prossimo evento" le verifica prima di chiederlo. -->
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>TouchDawn mostra il prossimo evento dell'agenda sulla barra Scrivania.</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>TouchDawn mostra il prossimo evento dell'agenda sulla barra Scrivania.</string>
+	<!-- Per il meteo basato sulla posizione attuale. Senza queste stringhe la
+	     richiesta di posizione non parte e il meteo usa la città fissa. -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>TouchDawn usa la tua posizione per mostrare il meteo del luogo in cui ti trovi.</string>
+	<key>NSLocationUsageDescription</key>
+	<string>TouchDawn usa la tua posizione per mostrare il meteo del luogo in cui ti trovi.</string>
+</dict>
+</plist>
